@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-04T14:20:34.753Z",
+  "lastUpdated": "2026-12-05T07:57:11.235Z",
   "statistics": {
-    "totalSquads": 597,
+    "totalSquads": 598,
     "activeSquads": 0,
-    "emptySquads": 597,
+    "emptySquads": 598,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1195,
-    "failedFetches": 597,
-    "duration": "4019.0s"
+    "totalApiCalls": 1197,
+    "failedFetches": 598,
+    "duration": "4030.5s"
   },
   "squads": [
     {
@@ -924,7 +924,7 @@
     {
       "name": {
         "squad": "CAESAR",
-        "memberCount": 204
+        "memberCount": 205
       },
       "count": 0,
       "memberStats": null,
@@ -5253,6 +5253,15 @@
     {
       "name": {
         "squad": "Wolves",
+        "memberCount": 1
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
+        "squad": "World",
         "memberCount": 1
       },
       "count": 0,
