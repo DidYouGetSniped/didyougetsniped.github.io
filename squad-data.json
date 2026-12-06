@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-05T21:11:46.799Z",
+  "lastUpdated": "2026-12-06T21:12:16.047Z",
   "statistics": {
-    "totalSquads": 597,
+    "totalSquads": 598,
     "activeSquads": 0,
-    "emptySquads": 597,
+    "emptySquads": 598,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1195,
-    "failedFetches": 597,
-    "duration": "4011.7s"
+    "totalApiCalls": 1197,
+    "failedFetches": 598,
+    "duration": "4038.1s"
   },
   "squads": [
     {
@@ -502,6 +502,15 @@
       "name": {
         "squad": "ATHENA",
         "memberCount": 2
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
+        "squad": "ATOMIC",
+        "memberCount": 1
       },
       "count": 0,
       "memberStats": null,
@@ -1005,7 +1014,7 @@
     {
       "name": {
         "squad": "Code",
-        "memberCount": 17
+        "memberCount": 16
       },
       "count": 0,
       "memberStats": null,
@@ -3678,7 +3687,7 @@
     {
       "name": {
         "squad": "RAPTURE",
-        "memberCount": 4
+        "memberCount": 5
       },
       "count": 0,
       "memberStats": null,
@@ -5108,6 +5117,15 @@
     },
     {
       "name": {
+        "squad": "W0LVES",
+        "memberCount": 1
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
         "squad": "Waffles",
         "memberCount": 1
       },
@@ -5288,15 +5306,6 @@
     },
     {
       "name": {
-        "squad": "WTW",
-        "memberCount": 2
-      },
-      "count": 0,
-      "memberStats": null,
-      "members": []
-    },
-    {
-      "name": {
         "squad": "WUWUWU",
         "memberCount": 2
       },
@@ -5334,7 +5343,7 @@
     {
       "name": {
         "squad": "YAY",
-        "memberCount": 37
+        "memberCount": 38
       },
       "count": 0,
       "memberStats": null,
