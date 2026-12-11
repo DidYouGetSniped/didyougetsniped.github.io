@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T03:46:07.907Z",
+  "lastUpdated": "2026-12-11T06:40:01.959Z",
   "statistics": {
     "totalSquads": 598,
     "activeSquads": 0,
@@ -18,7 +18,7 @@
   "fetchInfo": {
     "totalApiCalls": 1197,
     "failedFetches": 598,
-    "duration": "4031.1s"
+    "duration": "4030.5s"
   },
   "squads": [
     {
@@ -509,15 +509,6 @@
     },
     {
       "name": {
-        "squad": "ATOMIC",
-        "memberCount": 1
-      },
-      "count": 0,
-      "memberStats": null,
-      "members": []
-    },
-    {
-      "name": {
         "squad": "^_^AURA",
         "memberCount": 43
       },
@@ -681,7 +672,7 @@
     {
       "name": {
         "squad": "BEAMX",
-        "memberCount": 6
+        "memberCount": 7
       },
       "count": 0,
       "memberStats": null,
@@ -4874,6 +4865,15 @@
     },
     {
       "name": {
+        "squad": "TRASH",
+        "memberCount": 1
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
         "squad": "TRUCK",
         "memberCount": 1
       },
@@ -5343,7 +5343,7 @@
     {
       "name": {
         "squad": "YAY",
-        "memberCount": 38
+        "memberCount": 39
       },
       "count": 0,
       "memberStats": null,
