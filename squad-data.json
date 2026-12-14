@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T05:11:21.464Z",
+  "lastUpdated": "2026-12-14T04:37:43.836Z",
   "statistics": {
     "totalSquads": 600,
     "activeSquads": 0,
@@ -18,7 +18,7 @@
   "fetchInfo": {
     "totalApiCalls": 1201,
     "failedFetches": 600,
-    "duration": "4037.0s"
+    "duration": "4028.9s"
   },
   "squads": [
     {
@@ -1104,7 +1104,7 @@
     {
       "name": {
         "squad": "CROSS",
-        "memberCount": 33
+        "memberCount": 32
       },
       "count": 0,
       "memberStats": null,
@@ -3956,6 +3956,15 @@
     },
     {
       "name": {
+        "squad": "SABOTEN",
+        "memberCount": 1
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
         "squad": "Saikyo",
         "memberCount": 1
       },
@@ -4363,15 +4372,6 @@
       "name": {
         "squad": "SOF",
         "memberCount": 30
-      },
-      "count": 0,
-      "memberStats": null,
-      "members": []
-    },
-    {
-      "name": {
-        "squad": "SoH",
-        "memberCount": 1
       },
       "count": 0,
       "memberStats": null,
@@ -5361,7 +5361,7 @@
     {
       "name": {
         "squad": "YAY",
-        "memberCount": 40
+        "memberCount": 41
       },
       "count": 0,
       "memberStats": null,
