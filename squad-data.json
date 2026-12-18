@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-18T05:45:46.501Z",
+  "lastUpdated": "2026-12-18T18:38:11.298Z",
   "statistics": {
-    "totalSquads": 600,
+    "totalSquads": 601,
     "activeSquads": 0,
-    "emptySquads": 600,
+    "emptySquads": 601,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1201,
-    "failedFetches": 600,
-    "duration": "4037.9s"
+    "totalApiCalls": 1203,
+    "failedFetches": 601,
+    "duration": "4055.7s"
   },
   "squads": [
     {
@@ -384,6 +384,15 @@
     {
       "name": {
         "squad": "ANIME",
+        "memberCount": 1
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
+        "squad": "*ANZAC*",
         "memberCount": 1
       },
       "count": 0,
@@ -1572,7 +1581,7 @@
     {
       "name": {
         "squad": "EXP",
-        "memberCount": 46
+        "memberCount": 45
       },
       "count": 0,
       "memberStats": null,
