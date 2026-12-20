@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-19T17:52:06.871Z",
+  "lastUpdated": "2026-12-20T05:23:16.308Z",
   "statistics": {
-    "totalSquads": 601,
+    "totalSquads": 600,
     "activeSquads": 0,
-    "emptySquads": 601,
+    "emptySquads": 600,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1203,
-    "failedFetches": 601,
-    "duration": "4057.7s"
+    "totalApiCalls": 1201,
+    "failedFetches": 600,
+    "duration": "4035.2s"
   },
   "squads": [
     {
@@ -1573,15 +1573,6 @@
       "name": {
         "squad": "Exile",
         "memberCount": 9
-      },
-      "count": 0,
-      "memberStats": null,
-      "members": []
-    },
-    {
-      "name": {
-        "squad": "EXP",
-        "memberCount": 39
       },
       "count": 0,
       "memberStats": null,
@@ -3633,7 +3624,7 @@
     {
       "name": {
         "squad": "PTSD",
-        "memberCount": 3
+        "memberCount": 2
       },
       "count": 0,
       "memberStats": null,
