@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-22T20:04:19.857Z",
+  "lastUpdated": "2026-12-23T06:31:03.389Z",
   "statistics": {
-    "totalSquads": 600,
+    "totalSquads": 601,
     "activeSquads": 0,
-    "emptySquads": 600,
+    "emptySquads": 601,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1201,
-    "failedFetches": 600,
-    "duration": "4037.7s"
+    "totalApiCalls": 1203,
+    "failedFetches": 601,
+    "duration": "4061.0s"
   },
   "squads": [
     {
@@ -1573,6 +1573,15 @@
       "name": {
         "squad": "Exile",
         "memberCount": 9
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
+        "squad": "EXP",
+        "memberCount": 1
       },
       "count": 0,
       "memberStats": null,
