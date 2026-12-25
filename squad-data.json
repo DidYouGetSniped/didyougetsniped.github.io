@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T06:19:40.411Z",
+  "lastUpdated": "2026-12-25T19:37:52.651Z",
   "statistics": {
     "totalSquads": 602,
     "activeSquads": 0,
@@ -18,7 +18,7 @@
   "fetchInfo": {
     "totalApiCalls": 1205,
     "failedFetches": 602,
-    "duration": "4057.1s"
+    "duration": "4060.1s"
   },
   "squads": [
     {
@@ -1267,6 +1267,15 @@
       "name": {
         "squad": "DEV",
         "memberCount": 3
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
+        "squad": "DEVGRU",
+        "memberCount": 1
       },
       "count": 0,
       "memberStats": null,
@@ -3336,7 +3345,7 @@
     {
       "name": {
         "squad": "PAIN",
-        "memberCount": 57
+        "memberCount": 58
       },
       "count": 0,
       "memberStats": null,
@@ -5153,15 +5162,6 @@
     },
     {
       "name": {
-        "squad": "VVV",
-        "memberCount": 1
-      },
-      "count": 0,
-      "memberStats": null,
-      "members": []
-    },
-    {
-      "name": {
         "squad": "W0LVES",
         "memberCount": 2
       },
@@ -5379,7 +5379,7 @@
     {
       "name": {
         "squad": "YAY",
-        "memberCount": 43
+        "memberCount": 44
       },
       "count": 0,
       "memberStats": null,
