@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-28T06:34:45.879Z",
+  "lastUpdated": "2026-12-28T23:16:37.879Z",
   "statistics": {
-    "totalSquads": 601,
+    "totalSquads": 602,
     "activeSquads": 0,
-    "emptySquads": 601,
+    "emptySquads": 602,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1203,
-    "failedFetches": 601,
-    "duration": "4057.8s"
+    "totalApiCalls": 1205,
+    "failedFetches": 602,
+    "duration": "4057.5s"
   },
   "squads": [
     {
@@ -942,7 +942,7 @@
     {
       "name": {
         "squad": "CAESAR",
-        "memberCount": 205
+        "memberCount": 206
       },
       "count": 0,
       "memberStats": null,
@@ -3623,6 +3623,15 @@
     },
     {
       "name": {
+        "squad": "PSYCH",
+        "memberCount": 3
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
         "squad": "-PTS-",
         "memberCount": 1
       },
@@ -3696,7 +3705,7 @@
     {
       "name": {
         "squad": "RAGE",
-        "memberCount": 92
+        "memberCount": 91
       },
       "count": 0,
       "memberStats": null,
@@ -4956,7 +4965,7 @@
     {
       "name": {
         "squad": "UCHIHA",
-        "memberCount": 3
+        "memberCount": 4
       },
       "count": 0,
       "memberStats": null,
