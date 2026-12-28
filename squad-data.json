@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-27T19:01:22.510Z",
+  "lastUpdated": "2026-12-28T06:34:45.879Z",
   "statistics": {
-    "totalSquads": 602,
+    "totalSquads": 601,
     "activeSquads": 0,
-    "emptySquads": 602,
+    "emptySquads": 601,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1205,
-    "failedFetches": 602,
-    "duration": "4060.7s"
+    "totalApiCalls": 1203,
+    "failedFetches": 601,
+    "duration": "4057.8s"
   },
   "squads": [
     {
@@ -1096,15 +1096,6 @@
       "name": {
         "squad": "Corgi",
         "memberCount": 4
-      },
-      "count": 0,
-      "memberStats": null,
-      "members": []
-    },
-    {
-      "name": {
-        "squad": "Crates4U",
-        "memberCount": 1
       },
       "count": 0,
       "memberStats": null,
