@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-29T07:37:32.087Z",
+  "lastUpdated": "2026-12-29T20:52:46.978Z",
   "statistics": {
-    "totalSquads": 602,
+    "totalSquads": 603,
     "activeSquads": 0,
-    "emptySquads": 602,
+    "emptySquads": 603,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1205,
-    "failedFetches": 602,
-    "duration": "4056.9s"
+    "totalApiCalls": 1207,
+    "failedFetches": 603,
+    "duration": "4062.3s"
   },
   "squads": [
     {
@@ -3173,6 +3173,15 @@
     },
     {
       "name": {
+        "squad": "Neymar",
+        "memberCount": 1
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
         "squad": "NK-Zone",
         "memberCount": 1
       },
@@ -3705,7 +3714,7 @@
     {
       "name": {
         "squad": "RAGE",
-        "memberCount": 91
+        "memberCount": 90
       },
       "count": 0,
       "memberStats": null,
