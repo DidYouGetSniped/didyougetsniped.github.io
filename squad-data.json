@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-30T06:44:11.146Z",
+  "lastUpdated": "2026-12-30T20:21:11.319Z",
   "statistics": {
-    "totalSquads": 603,
+    "totalSquads": 604,
     "activeSquads": 0,
-    "emptySquads": 603,
+    "emptySquads": 604,
     "totalMembers": 0,
     "averageMembers": 0
   },
@@ -16,9 +16,9 @@
     "totalPlayers": 0
   },
   "fetchInfo": {
-    "totalApiCalls": 1207,
-    "failedFetches": 603,
-    "duration": "4061.0s"
+    "totalApiCalls": 1209,
+    "failedFetches": 604,
+    "duration": "4073.9s"
   },
   "squads": [
     {
@@ -3544,6 +3544,15 @@
       "name": {
         "squad": "POKE",
         "memberCount": 2
+      },
+      "count": 0,
+      "memberStats": null,
+      "members": []
+    },
+    {
+      "name": {
+        "squad": "POL",
+        "memberCount": 1
       },
       "count": 0,
       "memberStats": null,
